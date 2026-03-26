@@ -58,7 +58,7 @@ export const Footer = () => {
           <div className="row footerinferior">
             <div className="col-md-10">
               <p className="footer-bottom-text">
-                &copy; 2025 Geocartos S.A. de C.V. Todos los derechos reservados.
+                &copy; 2026 Geocartos S.A. de C.V. Todos los derechos reservados.
               </p>
             </div>
             <div className="col-md-2">
